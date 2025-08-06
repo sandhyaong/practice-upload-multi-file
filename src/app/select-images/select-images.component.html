@@ -1,0 +1,9 @@
+
+<div>
+	<img *ngFor="let url of urls" [src]="url" class="rounded mb-3" width="180">
+</div>
+<input type="file" multiple (change)="selectFiles($event)">
+<div class="pt-3">
+    <button class="btn btn-success btn-sm" (click)="uploadFiles($event)">Upload</button>
+  </div>
+  
